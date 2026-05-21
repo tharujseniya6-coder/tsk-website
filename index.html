@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TSK Studio</title>
+
+  <style>
+    
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+    }
+
+    header{
+      background:#222;
+      color:white;
+      padding:15px 50px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    header h1{
+      font-size:28px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#00bcd4;
+    }
+
+    .hero{
+      height:90vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content h2{
+      font-size:50px;
+      margin-bottom:20px;
+    }
+
+    .hero-content p{
+      font-size:20px;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 30px;
+      background:#00bcd4;
+      color:white;
+      text-decoration:none;
+      border-radius:5px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#0097a7;
+    }
+
+    .about-section{
+      padding:80px 50px;
+      text-align:center;
+      background:white;
+    }
+
+    .about-section h2{
+      font-size:40px;
+      margin-bottom:20px;
+      color:#00bcd4;
+    }
+
+    .about-section p{
+      max-width:800px;
+      margin:auto;
+      font-size:18px;
+      line-height:1.8;
+    }
+
+    .services{
+      padding:60px 50px;
+    }
+
+    .services h2{
+      text-align:center;
+      font-size:38px;
+      color:#00bcd4;
+      margin-bottom:30px;
+    }
+
+    .features{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:white;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+      text-align:center;
+      overflow:hidden;
+    }
+
+    .card img{
+      width:100%;
+      height:180px;
+      object-fit:cover;
+      border-radius:8px;
+      margin-bottom:15px;
+    }
+
+    .card h3{
+      margin-bottom:12px;
+      color:#00bcd4;
+      font-size:22px;
+    }
+
+    .card p{
+      font-size:16px;
+      line-height:1.6;
+    }
+
+    .team{
+      padding:50px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .member{
+      background:white;
+      padding:30px;
+      border-radius:10px;
+      text-align:center;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .member img{
+      width:100px;
+      height:100px;
+      border-radius:50%;
+      margin-bottom:15px;
+      object-fit:cover;
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:30px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>TSK Studio</h1>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Welcome to My Website</h2>
+      <p>Create amazing websites with simple HTML and CSS.</p>
+      <a href="#" class="btn">Get Started</a>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <h2>About Us</h2>
+    <p>
+      We create modern, responsive, and professional websites
+      using simple and clean web technologies. Our mission is
+      to help beginners and businesses build a strong online presence.
+    </p>
+  </section>
+
+  <section class="services" id="services">
+    <h2>Our Services</h2>
+
+    <div class="features">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80" alt="AI image creation">
+        <h3>AI Image Creation</h3>
+        <p>Creative AI-based image generation and prompt-driven visual design for your projects.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="CapCut style video editing">
+        <h3>CapCut Video Editing</h3>
+        <p>Fast, modern, and social-media-ready editing for reels, shorts, and promotional videos.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" alt="Premiere Pro style editing">
+        <h3>Premiere Pro Editing</h3>
+        <p>Professional timeline editing, color work, transitions, and cinematic video production.</p>
+      </div>
+
+    </div>
+  </section>
+
+ <section class="team">
+  
+  <div class="member">
+    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="TSK Studio">
+    <h3>TSK Studio</h3>
+    <p>Web Designer</p>
+  </div>
+
+  <div class="member">
+    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Chat GPT">
+    <h3>Chat GPT</h3>
+    <p>Frontend Developer</p>
+  </div>
+
+</section>
+
+  <footer id="contact">
+    <p>© 2026 MySite. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

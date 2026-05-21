@@ -1,0 +1,250 @@
+<!-- Navigation Bar -->
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+
+  <style>
+
+.hero{
+  height:100vh;
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+  position:relative;
+  animation:slideShow 15s infinite;
+}
+
+.hero::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.5);
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+  padding:20px;
+}
+
+.hero-content h2{
+  font-size:55px;
+  margin-bottom:20px;
+}
+
+.hero-content p{
+  font-size:22px;
+  margin-bottom:30px;
+}
+
+.btn{
+  display:inline-block;
+  padding:12px 30px;
+  background:#00bcd4;
+  color:white;
+  text-decoration:none;
+  border-radius:5px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#0097a7;
+}
+
+/* LIVE IMAGE CHANGING ANIMATION */
+
+@keyframes slideShow{
+
+  0%{
+    background-image:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1600&auto=format&fit=crop');
+  }
+
+  33%{
+    background-image:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=1600&auto=format&fit=crop');
+  }
+
+  66%{
+    background-image:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1572044162444-ad60f128bdea?q=80&w=1600&auto=format&fit=crop');
+  }
+
+  100%{
+    background-image:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1600&auto=format&fit=crop');
+  }
+}
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+      line-height:1.8;
+    }
+
+    header{
+      background:#222;
+      color:white;
+      padding:15px 50px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+    }
+
+    nav a:hover{
+      color:#00bcd4;
+    }
+
+    .about-container{
+      max-width:1000px;
+      margin:60px auto;
+      background:white;
+      padding:50px;
+      border-radius:10px;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .about-container h1{
+      text-align:center;
+      margin-bottom:30px;
+      color:#00bcd4;
+      font-size:40px;
+    }
+
+    .about-container p{
+      font-size:18px;
+      margin-bottom:20px;
+      text-align:justify;
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>TSK Studio</h2>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION WITH AUTO IMAGE SLIDER -->
+
+<section class="hero">
+
+  <div class="hero-content">
+    <h2>About Our Project</h2>
+
+    <p>
+      We create modern websites, AI designs, and professional
+      video editing projects for digital creators.
+    </p>
+
+    <a href="https://chat.openai.com/?q=introduce about TSK Studio" target="_blank" class="btn">
+  Learn More
+</a>
+</a>
+  </div>
+
+</section>
+
+  <section class="about-container">
+
+    <h1>About Our Project</h1>
+
+    <section class="features">
+
+  <div class="card">
+    <img 
+      src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1200&auto=format&fit=crop"
+      alt="AI Image Creation"
+      style="width:65%; border-radius:10px; margin-bottom:15px;"
+    >
+
+    <h3><ul>AI Image Creation</ul></h3>
+
+    <p>
+      Create stunning AI-generated artwork and creative designs
+      using advanced artificial intelligence tools and prompts.
+    </p>
+  </div>
+
+  <div class="card">
+    <img 
+      src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=1200&auto=format&fit=crop"
+      alt="CapCut Video Editing"
+      style="width:65%; border-radius:10px; margin-bottom:15px;"
+    >
+
+    <h3><ul>CapCut Editing</ul></h3>
+
+    <p>
+      Professional short video editing for TikTok, YouTube Shorts,
+      Instagram Reels, and social media content creation.
+    </p>
+  </div>
+
+  <div class="card">
+    <img 
+      src="https://images.unsplash.com/photo-1572044162444-ad60f128bdea?q=80&w=1200&auto=format&fit=crop"
+      alt="Premiere Pro Editing"
+      style="width:65%; border-radius:10px; margin-bottom:15px;"
+    >
+
+    <h3><ul>Premiere Pro Editing</ul></h3>
+
+    <p>
+      High-quality cinematic video editing using Adobe Premiere Pro
+      with transitions, effects, color grading, and audio sync.
+    </p>
+  </div>
+
+</section>
+
+  </section>
+
+  <footer>
+    <p>© 2026 MySite. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - TSK Studio</title>
+
+  <style>
+
+    .contact-form{
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-form h2{
+  margin-bottom:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  width:100%;
+  padding:12px;
+  margin-bottom:15px;
+  border:1px solid #ccc;
+  border-radius:5px;
+  font-size:16px;
+}
+
+.contact-form textarea{
+  height:120px;
+  resize:none;
+}
+
+.btn{
+  background:#ff4d4d;
+  color:white;
+  padding:12px 25px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+  font-size:16px;
+}
+
+.btn:hover{
+  background:#e63939;
+}
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+    }
+
+    /* NAVBAR */
+
+    header{
+      background:#111;
+      padding:15px 8%;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      color:white;
+      font-size:28px;
+      font-weight:bold;
+    }
+
+    .nav-links{
+      display:flex;
+      list-style:none;
+      gap:25px;
+    }
+
+    .nav-links a{
+      color:white;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    .nav-links a:hover{
+      color:#ff4d4d;
+    }
+
+    /* CONTACT HERO */
+
+    .contact-hero{
+      height:40vh;
+      background:url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1400') center/cover no-repeat;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      position:relative;
+    }
+
+    .contact-hero::before{
+      content:'';
+      position:absolute;
+      width:100%;
+      height:100%;
+      background:rgba(0,0,0,0.6);
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:2;
+    }
+
+    .hero-content h1{
+      font-size:50px;
+      margin-bottom:10px;
+    }
+
+    /* CONTACT SECTION */
+
+    .contact-section{
+      padding:60px 10%;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+    }
+
+    .contact-info{
+      background:white;
+      padding:30px;
+      border-radius:10px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .contact-info h2{
+      margin-bottom:20px;
+      color:#111;
+    }
+
+    .contact-info p{
+      margin-bottom:15px;
+      line-height:1.8;
+      font-size:17px;
+    }
+
+    /* FORM */
+
+    .contact-form{
+      background:white;
+      padding:30px;
+      border-radius:10px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .contact-form h2{
+      margin-bottom:20px;
+    }
+
+    .contact-form input,
+    .contact-form textarea{
+      width:100%;
+      padding:12px;
+      margin-bottom:15px;
+      border:1px solid #ccc;
+      border-radius:5px;
+      font-size:16px;
+    }
+
+    .contact-form textarea{
+      height:120px;
+      resize:none;
+    }
+
+    .btn{
+      display:inline-block;
+      background:#ff4d4d;
+      color:white;
+      padding:12px 25px;
+      border:none;
+      border-radius:5px;
+      cursor:pointer;
+      transition:0.3s;
+      font-size:16px;
+    }
+
+    .btn:hover{
+      background:#e63939;
+    }
+
+    /* FOOTER */
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:30px;
+    }
+
+    /* MOBILE */
+
+    @media(max-width:768px){
+
+      .contact-section{
+        grid-template-columns:1fr;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      .hero-content h1{
+        font-size:38px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <header>
+
+    <nav>
+
+      <div class="logo">TSK Studio</div>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <!-- HERO SECTION -->
+
+  <section class="contact-hero">
+
+    <div class="hero-content">
+
+      <h1>Contact Us</h1>
+
+      <p>We are ready to help your creative projects</p>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT SECTION -->
+
+  <section class="contact-section">
+
+    <!-- CONTACT INFO -->
+
+    <div class="contact-info">
+
+      <h2>Get In Touch</h2>
+
+      <p>📞 Phone: 077 499 5919</p>
+
+      <p>📧 Email: tharujseniyakarunarathna@gmail.com</p>
+
+      <p>📍 Location: Sri Lanka</p>
+
+      <p>🎨 Services: Photo Editing, Video Editing, Graphic Design, AI Image Generation</p>
+
+      <p>⏰ Available: Monday - Saturday | 8.00 AM - 8.00 PM</p>
+
+    </div>
+
+    <!-- CONTACT FORM -->
+
+    <!-- CONTACT FORM WITH WORKING EMAIL FUNCTION -->
+
+<section class="contact-form">
+
+  <h2>Send Message</h2>
+
+  <!-- FormSubmit Service -->
+  <form action="https://formsubmit.co/tharujseniya@gmail.com@gmail.com" method="POST">
+
+    <!-- Disable Captcha -->
+    <input type="hidden" name="_captcha" value="false">
+
+    <!-- Redirect After Submit -->
+    <input type="hidden" name="_next" value="thankyou.html">
+
+    <input type="text" 
+           name="name" 
+           placeholder="Your Name" 
+           required>
+
+    <input type="email" 
+           name="email" 
+           placeholder="Your Email" 
+           required>
+
+    <input type="text" 
+           name="subject" 
+           placeholder="Subject">
+
+    <textarea name="message" 
+              placeholder="Your Message"
+              required></textarea>
+
+    <button type="submit" class="btn">
+      Send Message
+    </button>
+
+  </form>
+
+</section>
+
+        
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>© 2026 TSK Studio | All Rights Reserved</p>
+
+  </footer>
+
+</body>
+</html>

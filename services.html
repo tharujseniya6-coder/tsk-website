@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TSK Studio Services</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+    }
+
+    /* NAVBAR */
+    header{
+      width:100%;
+      background:#111;
+      padding:15px 8%;
+      position:fixed;
+      top:0;
+      left:0;
+      z-index:1000;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      color:white;
+      font-size:28px;
+      font-weight:bold;
+    }
+
+    .nav-links{
+      list-style:none;
+      display:flex;
+      gap:25px;
+    }
+
+    .nav-links li a{
+      color:white;
+      text-decoration:none;
+      font-size:17px;
+      transition:0.3s;
+      position:relative;
+    }
+
+    .nav-links li a::after{
+      content:'';
+      position:absolute;
+      left:0;
+      bottom:-5px;
+      width:0%;
+      height:2px;
+      background:#ff4d4d;
+      transition:0.3s;
+    }
+
+    .nav-links li a:hover::after{
+      width:100%;
+    }
+
+    .nav-links li a:hover{
+      color:#ff4d4d;
+    }
+
+    /* HERO SECTION */
+    .hero{
+      height:70vh;
+      background:url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1400') center/cover no-repeat;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      position:relative;
+      margin-top:70px;
+    }
+
+    .hero::before{
+      content:'';
+      position:absolute;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+      background:rgba(0,0,0,0.6);
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:2;
+    }
+
+    .hero h1{
+      font-size:55px;
+      margin-bottom:15px;
+    }
+
+    .hero p{
+      font-size:22px;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 28px;
+      background:#ff4d4d;
+      color:white;
+      text-decoration:none;
+      border-radius:5px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#e63939;
+    }
+
+    /* SERVICES */
+    .services{
+      padding:60px 10%;
+      text-align:center;
+    }
+
+    .services h2{
+      font-size:40px;
+      margin-bottom:40px;
+    }
+
+    .service-box{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      border-radius:12px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+      border-radius:10px;
+      margin-bottom:15px;
+    }
+
+    .card h3{
+      margin-bottom:10px;
+      font-size:25px;
+    }
+
+    .card p{
+      font-size:15px;
+      line-height:1.6;
+    }
+
+    /* CONTACT */
+    .contact{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:40px 20px;
+    }
+
+    .contact h2{
+      margin-bottom:15px;
+      font-size:35px;
+    }
+
+    .contact p{
+      margin-bottom:10px;
+    }
+
+    /* MOBILE */
+    @media(max-width:768px){
+
+      nav{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+
+      .hero h1{
+        font-size:40px;
+      }
+
+      .hero p{
+        font-size:18px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav>
+
+      <div class="logo">TSK Studio</div>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1>TSK Studio</h1>
+
+      <p>Professional Photo & Video Editing Services</p>
+
+      <a href="https://chat.openai.com/" target="_blank" class="btn">
+        Learn More
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="services">
+
+    <h2>Our Services</h2>
+
+    <div class="service-box">
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1200" alt="Photo Editing">
+
+        <h3>Photo Editing</h3>
+
+        <p>
+          Professional photo retouching, background removal,
+          color correction, AI enhancements, and social media editing.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=1200" alt="Video Editing">
+
+        <h3>Video Editing</h3>
+
+        <p>
+          High-quality cinematic video editing for YouTube,
+          TikTok, weddings, advertisements, and business promotions.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200" alt="Graphic Design">
+
+        <h3>Graphic Design</h3>
+
+        <p>
+          Posters, banners, logos, thumbnails, flyers,
+          and creative designs for your business or social media.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>📞 077 499 5919</p>
+
+    <p>🎨 TSK Studio | AI Prompts</p>
+
+  </section>
+
+</body>
+</html>
